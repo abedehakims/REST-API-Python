@@ -1,4 +1,4 @@
-# High-Performance RESTful API with Python 🐹
+# High-Performance RESTful API with Python 🐍
 
 [![Go Report Card](https://goreportcard.com/badge/github.com/abedehakims/Rest-API-Golang)](https://goreportcard.com/report/github.com/abedehakims/Rest-API-Golang)
 ![Go Version](https://img.shields.io/badge/Go-1.20%2B-00ADD8?style=flat&logo=go)
